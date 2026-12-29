@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><title>Downverse</title>
+<style>
+body{width:370px;padding:14px;background:#141725;color:#f2f3fc;font:14px 'Segoe UI',sans-serif}h2{margin:0 0 10px}textarea{box-sizing:border-box;width:100%;padding:10px;border-radius:8px;background:#22263a;color:white;border:1px solid #494769;resize:vertical}button{background:#6542dc;color:white;font-weight:600;padding:10px;border:0;border-radius:7px;cursor:pointer}#clear{background:#333951}p{color:#cbc8e0}
+button:focus-visible{outline:2px solid white}button:disabled{opacity:.55}
+#results{max-height:200px;overflow:auto;background:#1b1e2d;border-radius:8px}
+label{display:flex;align-items:center;gap:6px;border-bottom:1px solid #333951;padding:10px 6px;cursor:pointer}
+span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+strong{color:#b69dff;font-size:12px}
+#add,#append{background:#333951}#status{line-height:1.45;margin-bottom:2px}
+</style>
+<h2 style="display:flex;align-items:center;gap:9px"><img src="icon32.png" width="28" height="28" alt="">Downverse</h2>
+<p><button id="find">Scan again</button> <button id="add">Add page</button></p>
+<div id="results"></div>
+<p id="found" hidden><button id="direct">Copy selected</button> <button id="append">Add selected</button> <button id="all">Select all</button></p>
+<textarea rows="4" id="links" aria-label="Collected links" placeholder="Add this page or paste links"></textarea>
+<p><button id="copy">Copy for Downverse</button> <button id="clear">Clear</button></p>
+<p id="status" role="status">Looking for videos in this tab…</p>
+<script src="detect.js"></script><script src="popup.js"></script></html>

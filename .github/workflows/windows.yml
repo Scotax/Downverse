@@ -1,0 +1,26 @@
+name: Windows checks
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  desktop:
+    runs-on: windows-2022
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Build Lite and check the browser helper
+        shell: pwsh
+        run: |
+          ./build.ps1 -Lite
+          node --check extension/popup.js
+          if ($LASTEXITCODE) { throw 'Invalid popup' }
+          node tests/extension.js
+          if ($LASTEXITCODE) { throw 'Extension check failed' }
+      - name: Compile the WPF test harness
+        shell: pwsh
+        run: ./build.ps1 -Test

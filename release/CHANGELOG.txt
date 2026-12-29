@@ -1,0 +1,90 @@
+Downverse 10.0   /   Windows x64   /   Stable build
+Windows file version 10.0.6.0
+
+10.0.6 · Manual browser and ad blocking
+Choose Manual browser to browse to a page and select videos directly. Back,
+Forward, Reload and the address bar work in the scanner. Use Pick on page
+or Add URL if an automatic scan misses a video. The original batch stays
+in place while you choose. Saved browser profiles include uBlock Origin
+Lite for Edge. Private sessions and automatic scans keep extensions off.
+
+10.0.5 · Batch link scanning
+Paste one page per line and choose Scan links or View links. Check the entire
+list, including pages with JavaScript players. Review individual matches or
+select all. Copy unique URLs in paste order, save a text file or send the
+results to Downloads with the original embedding pages and titles attached.
+
+10.0.4 · Automatic player checks and episode titles
+Paste one webpage and click Download. Downverse can check a JavaScript player
+in a muted, temporary browser and recognize quality options listed by one HLS
+playlist. Unrelated streams still need review. Turn this check off in Settings.
+Embedded videos keep a readable page or episode title through download and
+history. Type a different title in Output to override it.
+
+10.0.3 · Automatic video detection
+Paste a web page to fill in a single clear player and its referring page.
+Multiple matches stay available for review. Cards retain their output settings.
+Open the optional Link Collector to scan the active tab. Copy selected transfers
+a player and the referring page together, including for dynamic Vimeo embeds.
+
+10.0.2 · Minimize to taskbar
+Downverse stays on the taskbar when minimized, including after upgrading.
+Turn off Keep on taskbar when minimized in Settings to use only the system tray.
+
+10.0.1 · Automatic titles
+Pasted video and playlist links fill an editable title in Output and Cards.
+Copy the title, keep the source name, or type a custom one. Embedded pages
+and pasted players can show their own titles while you select the video.
+
+10.0 Stable · Downverse
+The following roadmap milestones ship together in this Windows release.
+10.0  Integrated Windows app, signed update client and GitHub source package.
+ 9.5  Concurrent segment budget, retry backoff and low memory mode.
+ 9.0  Local Whisper transcription, ranked transcript excerpts and Markdown exports.
+ 8.5  Courses, lesson progress, notes, timestamp bookmarks and transcript search.
+ 8.0  Tabbed browser, saved profiles, private sessions and bookmarks.
+ 7.5  Ranked players, source filters, lazy attributes and open shadow-root scans.
+ 7.0  Editable cards with per-item settings, CSV and TSV import.
+All milestones are part of this build. There are no separate 7.x to 9.x installers.
+
+6.12 DownDock
+One video and its embedding page count as a single link. To discover players,
+paste the page by itself in Embedding page and choose Find videos.
+Paste a yt-dlp command to fill in the video, referring page, title and format.
+Add more commands on separate lines. Existing settings and sessions carry over.
+
+6.11 Embedded video downloads, titles and sign-ins
+Drift retains the page that hosts each selected player. Older failed Vimeo
+jobs can find their original player on a page you specify and retry.
+Custom titles apply to filenames and media tags. Rename a batch or choose
+a title for each selected video. Existing files keep their names.
+Drift's scan browser now remembers site sessions on this Windows account.
+Private uses a temporary session. Clear saved site data in Settings.
+
+6.10 Smart video detection
+Scan pasted pages, review embedded players, inspect available resolutions,
+and send selected links to the download queue. An isolated WebView2 window
+finds media loaded during playback. The optional Chromium helper now reads
+players and recent media resources in the active tab when requested.
+
+4.0 and 4.5
+Recurring jobs, folder watches, output rules, battery pause, network recovery,
+storage suggestions, multiple formats, dashboard, statistics, duplicate scanning,
+Explorer actions, optional hotkeys and the Link Collector extension.
+
+5.0 and 5.5
+Offline Whisper subtitles, caption search, timing and local translation support,
+scene and silence markers, GIF and frame export, video speed, crop, watermarks,
+compression samples, modern codecs, metadata and audio processing, appearance
+controls and Hindi and Odia navigation.
+
+6.0 roadmap and 6.09 build
+Queue and profile recovery, media checks, retry options, diagnostic reports,
+history retention, backup, repair, setup, portable and offline packages.
+
+Known limits
+Unsigned local build. No hosted Drift update feed. Complete public distribution
+review, clean installation and removal tests, hardware and display coverage,
+antivirus checks, and external beta testing are still pending. Language coverage
+is partial. Translation requires a local LibreTranslate service. Site access can
+change. Use only media you have permission to download.

@@ -1,0 +1,7 @@
+Downverse 10.0   /   Local evaluation build
+
+The Downverse project owner has not selected a public license for the app.
+No new public licensing terms are granted here. Third-party software and model
+files remain subject to their respective terms. See Third-Party-Licenses and
+Source-Information.txt. The upstream yt-dlp source license alone does not cover
+all components in the packaged executables.

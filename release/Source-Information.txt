@@ -1,0 +1,50 @@
+Downverse 10.0 local build. The source archive contains Downverse code, tests and build scripts.
+The main app uses separate unmodified command-line programs. The online installer
+may retrieve newer versions. Embedded file hashes are listed below.
+
+yt-dlp.exe 2026.12.12
+https://github.com/yt-dlp/yt-dlp/releases/tag/2026.12.12
+https://github.com/yt-dlp/yt-dlp#licensing
+The project source license and standalone distribution notices differ.
+4ECF269CF8D492DF9A1E5C8B52658A2B531BB18CB7739045229707FA3D8C76B6
+
+FFmpeg and FFprobe N-122760-g33b215d155-20260216
+https://github.com/FFmpeg/FFmpeg/tree/33b215d155
+https://github.com/yt-dlp/FFmpeg-Builds
+https://ffmpeg.org/legal.html
+FFmpeg C4B2D657F5199828CF319186211F3E705EFB5304C8578DE1F61A54D337FB33DE
+FFprobe 8BAD771F1E2858AF41A378E0662D3ABB8822C9EC292E42245625EC1908E7AC41
+
+Node.js v24.24.0
+https://github.com/nodejs/node/tree/v24.24.0
+C817B866AB733D09E1A996ACDA3CE713FB6AA57CB950A276F94DA5836998BD62
+
+Whisper Tiny, multilingual GGML
+https://huggingface.co/ggerganov/whisper.cpp/blob/main/ggml-tiny.bin
+https://github.com/openai/whisper
+https://github.com/ggml-org/whisper.cpp
+be07e048e1e599ad46341c8d2a135645097a538221678b7acdd1b1919c6e1b21
+
+Upstream references and selected license texts are provided for review. This
+folder does not contain complete corresponding sources and dependency notices
+for every bundled binary. Review the exact binaries and collect those materials
+before redistribution.
+
+
+Html Agility Pack 1.13.2
+https://www.nuget.org/packages/HtmlAgilityPack/1.13.2
+https://github.com/zzzprojects/html-agility-pack
+Package SHA-256 3A7FE62BEB32FC0AB45615CE2A0FC8ED311A441FD03FA6FE4F1FB28A0E771D20
+
+Microsoft WebView2 SDK 1.0.4443.33, managed wrappers and x64 loader
+https://www.nuget.org/packages/Microsoft.Web.WebView2/1.0.4443.33
+https://learn.microsoft.com/en-us/microsoft-edge/webview2/
+Package SHA-256 A570CB0767DB31C525040C4F889AA32CEDBD71FF92D5FC2E0E98B85F9530D44B
+The browser runtime is supplied separately by the operating system or user.
+
+uBlock Origin Lite for Microsoft Edge 2026.1228.1533, unmodified
+https://github.com/uBlockOrigin/uBOL-home/releases/download/2026.1228.1533/uBOLite_2026.1228.1533.edge.zip
+https://github.com/uBlockOrigin/uBOL-home/releases/tag/2026.1228.1533
+Source and build scripts https://github.com/gorhill/uBlock/tree/master/platform/mv3
+GPLv3 license in the extension's LICENSE.txt and Third-Party-Licenses/uBlock-Origin-Lite.txt
+Package SHA-256 969748B7199B13B7A43CC693FCCF38B585E4335FA04CD02C13B48FDEADAFDBA9
